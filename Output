@@ -1,0 +1,20 @@
+// Output
+
+Enter student name: kishlay raj
+Enter number of subjects: 5
+Enter marks for Subject 1: 95
+Enter marks for Subject 2: 65
+Enter marks for Subject 3: 45
+Enter marks for Subject 4: 54
+Enter marks for Subject 5: 45
+
+=============================
+      STUDENT REPORT CARD    
+=============================
+Student Name : kishlay raj
+Marks        : 95, 65, 45, 54, 45
+Average      : 60.80
+Grade        : C
+=============================
+
+C:\Users\KISHLAY RAJ\OneDrive\Desktop\project>
